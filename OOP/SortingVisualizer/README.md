@@ -1,6 +1,7 @@
+
 # Sorting Algorithm Visualizer
 
-A Java Swing-based desktop application that visualizes sorting algorithms through animated bars. This project helps students understand how sorting algorithms work and compare their performance.
+A Java-based desktop application that visualizes popular sorting algorithms through interactive graphical animations. Built using Object-Oriented Programming (OOP) concepts and Java Swing to demonstrate how different sorting techniques work step by step.
 
 ## Features
 
@@ -11,15 +12,16 @@ A Java Swing-based desktop application that visualizes sorting algorithms throug
 - **Sorting Controls:** Start, pause/resume, and reset the visualization.
 - **Performance Metrics:** Track comparisons and swaps or writes.
 - **Complexity Information:** View the time complexity of each algorithm.
-- **Interactive GUI:** Built using Java Swing.
+- **Interactive GUI:** Built using Java Swing and AWT.
 
 ## Technologies Used
 
 - Java
 - Java Swing
-- Abstract Window Toolkit (AWT)
+- Java AWT
+- Object-Oriented Programming (OOP)
 
-## Algorithms and Time Complexity
+## Sorting Algorithms and Time Complexity
 
 | Algorithm | Best Case | Average Case | Worst Case |
 |---|---|---|---|
@@ -29,6 +31,23 @@ A Java Swing-based desktop application that visualizes sorting algorithms throug
 | Quick Sort | O(n log n) | O(n log n) | O(n²) |
 
 *Note: Bubble Sort achieves O(n) best-case time when the implementation detects an already sorted array.*
+
+## OOP Concepts Applied
+
+- **Encapsulation:** Organizing data and methods within classes.
+- **Abstraction:** Separating sorting logic from visualization.
+- **Inheritance:** Reusing functionality through class relationships, where applicable.
+- **Polymorphism:** Supporting different sorting implementations through common interfaces or methods, where applicable.
+
+## Project Structure
+
+```text
+SortingVisualizer/
+│
+├── SortingVisualizer.java
+├── README.md
+└── Other project files
+```
 
 ## Prerequisites
 
@@ -44,25 +63,25 @@ javac -version
 
 ## How to Run
 
-**1. Clone the repository**
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/ritulsrivastava007/college-projects.git
 ```
 
-**2. Navigate to the project folder**
+2. Navigate to the project directory:
 
 ```bash
 cd college-projects/OOP/SortingVisualizer
 ```
 
-**3. Compile the Java program**
+3. Compile the Java program:
 
 ```bash
 javac SortingVisualizer.java
 ```
 
-**4. Run the application**
+4. Run the application:
 
 ```bash
 java SortingVisualizer
@@ -70,19 +89,19 @@ java SortingVisualizer
 
 ## Learning Outcomes
 
-- Understanding sorting algorithms and their time complexities
-- Implementing algorithms using Java
-- Developing graphical user interfaces with Java Swing
-- Using animation to demonstrate algorithm execution
-- Comparing algorithm performance through operation counts
+- Understanding sorting algorithms and their time complexities.
+- Implementing algorithms using Java.
+- Applying Object-Oriented Programming principles.
+- Developing graphical user interfaces with Java Swing.
+- Comparing algorithm performance through operation counts.
 
 ## Future Enhancements
 
-- Add Insertion Sort and Heap Sort
-- Compare multiple algorithms side by side
-- Display elapsed execution time
-- Add step-by-step visualization
-- Improve the interface with additional themes
+- Add Insertion Sort and Heap Sort.
+- Compare multiple algorithms side by side.
+- Display elapsed execution time.
+- Add step-by-step visualization.
+- Improve the interface with additional themes.
 
 ## Author
 
@@ -93,4 +112,3 @@ GitHub: [@ritulsrivastava007](https://github.com/ritulsrivastava007)
 ---
 
 *Built as a Java and Object-Oriented Programming learning project.*
-
